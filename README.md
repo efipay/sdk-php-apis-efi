@@ -1,6 +1,6 @@
-<h1 align="center">SDK PHP para APIs Efí Bank</h1>
+<h1 align="center">SDK PHP para APIs Efí</h1>
 
-![Banner APIs Efí Bank](https://gnetbr.com/BJgSIUhlYs)
+![Banner APIs Efí](https://gnetbr.com/BJgSIUhlYs)
 
 <p align="center">
   <span><b>Português</b></span> |
@@ -132,7 +132,7 @@ Você pode executar usando qualquer servidor web, como Apache ou nginx, e abrir 
 
 ## **Como obter as credenciais Client-Id e Client-Secret**
 
-### **Crie uma nova aplicação para usar as APIs do Efí Bank:**
+### **Crie uma nova aplicação para usar as APIs do Efí:**
 1. Acesse o painel da conta digital do Efí no menu **API**.
 2. No menu lateral, clique em **Aplicações** e depois em **Criar aplicação**.
 3. Insira um nome para a aplicação e selecione quais APIs deseja ativar:  
@@ -196,7 +196,7 @@ A SDK pode ser integrada também com outros frameworks PHP. Certifique-se de ate
 
 A documentação completa com todos os endpoints e detalhes das APIs está disponível em https://dev.efipay.com.br/.
 
-Se você ainda não tem uma conta digital Efí Bank, [abra a sua agora](https://sejaefi.com.br)!
+Se você ainda não tem uma conta digital Efí, [abra a sua agora](https://sejaefi.com.br)!
 
 ## **Comunidade no Discord**
 

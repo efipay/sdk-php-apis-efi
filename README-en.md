@@ -1,6 +1,6 @@
-<h1 align="center">PHP SDK for Efí Bank APIs</h1>
+<h1 align="center">PHP SDK for Efí APIs</h1>
 
-![Efí Bank APIs Banner](https://gnetbr.com/BJgSIUhlYs)
+![Efí APIs Banner](https://gnetbr.com/BJgSIUhlYs)
 
 <p align="center">
   <span><b>Portuguese</b></span> |
@@ -130,7 +130,7 @@ You can run using any web server, such as Apache or nginx, and open any example 
 
 ## **How to Get Client-Id and Client-Secret Credentials**
 
-### **Create a New Application to Use Efí Bank APIs:**
+### **Create a New Application to Use Efí APIs:**
 1. Access the Efí digital account dashboard in the **API** menu.
 2. In the side menu, click on **Applications** and then **Create Application**.
 3. Enter a name for the application and select which APIs you want to activate:  
@@ -194,7 +194,7 @@ The SDK can also be integrated with other PHP frameworks. Ensure you meet the [*
 
 The complete documentation with all endpoints and API details is available at https://dev.efipay.com.br/.
 
-If you don't have an Efí Bank digital account yet, [open yours now](https://sejaefi.com.br)!
+If you don't have an Efí digital account yet, [open yours now](https://sejaefi.com.br)!
 
 ## **Discord Community**
 

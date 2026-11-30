@@ -190,7 +190,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['p12_file'])) {
 <body>
     <div class="container my-5">
         <div class="text-center mb-5">
-            <img src="https://dev.efipay.com.br/img/logo-efi-pay.svg" alt="Logo Efí Bank" style="height: 50px;">
+            <img src="https://dev.efipay.com.br/img/logo-efi-pay.svg" alt="Logo Efí" style="height: 50px;">
             <h1 class="h3 mt-3">Ferramenta de Certificados</h1>
             <p class="text-muted">Faça upload de um certificado .p12 para convertê-lo ou alterar sua senha.</p>
         </div>

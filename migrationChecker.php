@@ -281,7 +281,7 @@ $checker = new MigrationChecker();
 			align-content: center;
 			justify-content: space-around;
 			align-items: center;
-			background: url('https://raw.githubusercontent.com/efipay/comunidade-discord-efi/main/assets/img/logo-efi-footer.svg') #242939 no-repeat center center;
+			background: url('https://dev.efipay.com.br/img/logo-efi-pay.svg') #242939 no-repeat center center;
 			background-size: 130px;
 			animation: flash 1s linear infinite;
 			z-index: 9;
@@ -464,7 +464,7 @@ $checker = new MigrationChecker();
 	<header>
 		<nav class="container d-flex flex-wrap justify-content-center py-3 mb-2">
 			<a href="/" class="d-flex align-items-center link-body-emphasis text-decoration-none">
-				<img style="height: 40px;" src="https://dev.efipay.com.br/img/logo-efi-pay.svg" alt="Logo Efí Bank">
+				<img style="height: 40px;" src="https://dev.efipay.com.br/img/logo-efi-pay.svg" alt="Logo Efí">
 			</a>
 
 			<div class="d-inline-flex mt-2 mt-md-0 ms-md-auto">

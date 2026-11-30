@@ -118,7 +118,7 @@ try {
 		 */
 
 		/*
-		echo "<h3>Redirecionando para o ambiente seguro do banco...</h3>";
+		echo "<h3>Redirecionando para o ambiente seguro...</h3>";
 		echo $tdsChallenge['htmlTemplate'];
 		exit; // Interrompe a execução para não carregar mais nada na página
 		*/
@@ -171,7 +171,7 @@ try {
 
 		<body>
 			<div class="loader-container">
-				<h3>Aguarde, redirecionando para o seu banco...</h3>
+				<h3>Aguarde, redirecionando...</h3>
 				<p>Se você não for redirecionado automaticamente em alguns segundos, clique no botão abaixo.</p>
 
 				<form id="custom_tds_form" method="<?= htmlspecialchars($formData['method']) ?>"
