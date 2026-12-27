@@ -336,7 +336,7 @@ return [
             "scope" => "payloadlocationrec.read"
         ],
         "pixUnlinkLocationRecurrenceAutomatic" => [
-            "route" => "/v2/locrec/:id",
+            "route" => "/v2/locrec/:id/idRec",
             "method" => "DELETE",
             "scope" => "payloadlocationrec.write"
         ],
